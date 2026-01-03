@@ -29,20 +29,37 @@
 		57ECB1382F080F4B0032B9B3 /* RickAndMortyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RickAndMortyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		57ECB1772F0812700032B9B3 /* Exceptions for "RickAndMorty" folder in "RickAndMortyTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RickAndMortySwiftUITests/CharacterListViewModelTests.swift,
+				RickAndMortySwiftUITests/CharacterServiceTests.swift,
+				RickAndMortySwiftUITests/MockCharacterService.swift,
+				RickAndMortySwiftUITests/MockNetworkClient.swift,
+			);
+			target = 57ECB12D2F080F4B0032B9B3 /* RickAndMortyTests */;
+		};
+		57ECB17E2F0814420032B9B3 /* Exceptions for "RickAndMorty" folder in "RickAndMorty" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RickAndMortySwiftUITests/CharacterListViewModelTests.swift,
+				RickAndMortySwiftUITests/CharacterServiceTests.swift,
+				RickAndMortySwiftUITests/MockCharacterService.swift,
+				RickAndMortySwiftUITests/MockNetworkClient.swift,
+			);
+			target = 57ECB1202F080F4A0032B9B3 /* RickAndMorty */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		57ECB1232F080F4A0032B9B3 /* RickAndMorty */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				57ECB17E2F0814420032B9B3 /* Exceptions for "RickAndMorty" folder in "RickAndMorty" target */,
+				57ECB1772F0812700032B9B3 /* Exceptions for "RickAndMorty" folder in "RickAndMortyTests" target */,
+			);
 			path = RickAndMorty;
-			sourceTree = "<group>";
-		};
-		57ECB1312F080F4B0032B9B3 /* RickAndMortyTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RickAndMortyTests;
-			sourceTree = "<group>";
-		};
-		57ECB13B2F080F4B0032B9B3 /* RickAndMortyUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = RickAndMortyUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -76,8 +93,6 @@
 			isa = PBXGroup;
 			children = (
 				57ECB1232F080F4A0032B9B3 /* RickAndMorty */,
-				57ECB1312F080F4B0032B9B3 /* RickAndMortyTests */,
-				57ECB13B2F080F4B0032B9B3 /* RickAndMortyUITests */,
 				57ECB1222F080F4A0032B9B3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +145,6 @@
 			dependencies = (
 				57ECB1302F080F4B0032B9B3 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				57ECB1312F080F4B0032B9B3 /* RickAndMortyTests */,
-			);
 			name = RickAndMortyTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +164,6 @@
 			);
 			dependencies = (
 				57ECB13A2F080F4B0032B9B3 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				57ECB13B2F080F4B0032B9B3 /* RickAndMortyUITests */,
 			);
 			name = RickAndMortyUITests;
 			packageProductDependencies = (

@@ -8,10 +8,17 @@
 import SwiftUI
 
 @main
-struct RickAndMortyApp: App {
+struct RickAndMortySwiftUIApp: App {
+    private let characterService: CharacterServiceProtocol
+
+    init() {
+        let networkClient = URLSessionNetworkClient()
+        self.characterService = CharacterService(client: networkClient)
+    }
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CharacterListView(viewModel: CharacterListViewModel(service: characterService), service: characterService)
         }
     }
 }
